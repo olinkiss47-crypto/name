@@ -1,0 +1,12 @@
+{
+  "name": "lab-node-90s-retro",
+  "version": "1.0.0",
+  "description": "Лабораторная работа по Node.js и fs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

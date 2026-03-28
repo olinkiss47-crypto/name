@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Результат обработки</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="page page-result">
+    <section class="poster result-hero">
+      <div class="hero-top">
+        <div class="eyebrow">страница результатов</div>
+        <a class="mini-badge link-badge" href="/index.html">на главную</a>
+      </div>
+      <h1>До и после<br>обработки</h1>
+      <p class="lead narrow">
+        Информация считывается из файлов, созданных сервером с использованием модуля <b>fs</b>.
+        Рядом с каждым исправленным именем показано, сколько букв было изменено.
+      </p>
+    </section>
+
+    <section class="result-columns">
+      <article class="poster list-card light-card">
+        <div class="section-head">
+          <span class="section-no">02</span>
+          <h2>До обработки</h2>
+        </div>
+        <ul id="originalList" class="retro-list"></ul>
+      </article>
+
+      <article class="poster list-card accent-card">
+        <div class="section-head dark-head">
+          <span class="section-no">03</span>
+          <h2>После обработки</h2>
+        </div>
+        <ul id="processedList" class="retro-list bright-list"></ul>
+      </article>
+    </section>
+  </main>
+
+  <script src="/js/result.js"></script>
+</body>
+</html>

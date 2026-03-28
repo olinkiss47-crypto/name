@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаба Node.js | 70–90 style</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <main class="page page-home">
+    <section class="poster hero-panel">
+      <div class="hero-top">
+        <div class="eyebrow">лабораторная работа · node.js + fs</div>
+        <div class="mini-badge">retro vibe</div>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Имена<br>в стиле<br>70-90</h1>
+          <p class="lead">
+            Вставь массив имён в поле ниже или сгенерируй случайный набор. Сервер сохранит исходный список в один файл,
+            исправит регистр, отсортирует имена по алфавиту и запишет результат во второй файл.
+          </p>
+        </div>
+
+        <div class="stamp-card">
+          <div class="stamp-title">Что делает сайт</div>
+          <ul class="stamp-list">
+            <li>читает массив из textarea</li>
+            <li>случайно генерирует от 5 до 10 имён</li>
+            <li>использует массив из 15 базовых имён</li>
+            <li>работает через Node.js + Express</li>
+            <li>использует модуль fs</li>
+            <li>показывает число исправленных букв</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="poster input-panel">
+      <div class="section-head">
+        <span class="section-no">01</span>
+        <h2>Введите имена</h2>
+      </div>
+
+      <p class="hint">
+        Можно ввести свои имена вручную или нажать кнопку генерации. При генерации используется массив из 15 имён,
+        а регистр букв каждый раз задаётся случайно.
+      </p>
+
+
+
+      <textarea id="names" placeholder="иван
+пЕТЯ
+мария
+сАша
+анна"></textarea>
+
+      <div class="controls">
+        <button id="generateBtn" class="ghost-btn" type="button">Случайные имена</button>
+        <button id="processBtn" class="main-btn" type="button">Обработать и открыть</button>
+        <a href="/result.html" class="ghost-btn">Открыть 2-ю страницу</a>
+      </div>
+
+      <div id="status" class="status-box" aria-live="polite"></div>
+    </section>
+
+    <section class="poster footer-panel">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-big">Node.js</div>
+          <p>клиент–серверное приложение</p>
+        </div>
+        <div>
+          <div class="footer-big">fs</div>
+          <p>сохранение исходных и обработанных данных в файлы</p>
+        </div>
+        <div>
+          <div class="footer-big">исправления</div>
+          <p>на 2-й странице возле имени видно, сколько букв было исправлено</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+
+</html>

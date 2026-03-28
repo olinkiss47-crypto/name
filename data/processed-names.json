@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Дмитрий",
+    "correctedLetters": 2,
+    "source": "ДмиТриЙ"
+  },
+  {
+    "name": "Иван",
+    "correctedLetters": 3,
+    "source": "иВАн"
+  },
+  {
+    "name": "Максим",
+    "correctedLetters": 3,
+    "source": "маКсИм"
+  },
+  {
+    "name": "Ольга",
+    "correctedLetters": 3,
+    "source": "олЬгА"
+  },
+  {
+    "name": "Светлана",
+    "correctedLetters": 4,
+    "source": "СвЕТЛАна"
+  },
+  {
+    "name": "Сергей",
+    "correctedLetters": 4,
+    "source": "сеРГеЙ"
+  }
+]
